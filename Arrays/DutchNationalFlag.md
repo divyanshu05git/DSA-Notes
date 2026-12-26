@@ -2,20 +2,7 @@
 
 ## Problem
 **Sort an Array Containing 0s, 1s and 2s**
-
 - LeetCode: [75. Sort Colors](https://leetcode.com/problems/sort-colors/)
-- Approach: Three Pointers
-- Time Complexity: `O(n)`
-- Space Complexity: `O(1)`
-
-
-We divide the array into four regions:
-
-- `[0 ... l-1]` → All `0s`
-- `[l ... i-1]` → All `1s`
-- `[i ... r]` → Unsorted region
-- `[r+1 ... n-1]` → All `2s`
-
 
 ** nums[i] == 1**
 - Element is already in the correct region.
