@@ -83,27 +83,6 @@ else if (nums[i] == 2) {
 }
 ```
 
-## Dry Run
-
-Input:
-```text
-[2, 0, 2, 1, 1, 0]
-```
-
-| Step | Array | l | i | r | Action |
-|---|---|---:|---:|---:|---|
-| 1 | [0,0,2,1,1,2] | 0 | 0 | 4 | Swap 2 with right |
-| 2 | [0,0,2,1,1,2] | 1 | 1 | 4 | Swap 0 with left |
-| 3 | [0,0,2,1,1,2] | 2 | 2 | 4 | Swap 2 with right |
-| 4 | [0,0,1,1,2,2] | 2 | 2 | 3 | Swap 2 with right |
-| 5 | [0,0,1,1,2,2] | 2 | 3 | 3 | Process 1 |
-| 6 | [0,0,1,1,2,2] | 2 | 4 | 3 | Stop |
-
-Output:
-```text
-[0, 0, 1, 1, 2, 2]
-```
-
 ## Complexity Analysis
 
 - **Time Complexity:** `O(n)` — Each element is processed at most once.
