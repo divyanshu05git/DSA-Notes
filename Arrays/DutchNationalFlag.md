@@ -4,15 +4,6 @@
 **Sort an Array Containing 0s, 1s and 2s**
 - LeetCode: [75. Sort Colors](https://leetcode.com/problems/sort-colors/)
 
-** nums[i] == 1**
-- Element is already in the correct region.
-- Increment `i`.
-
-** nums[i] == 2**
-- Swap `nums[i]` with `nums[r]`.
-- Decrement `r`.
-- Do NOT increment `i`, because the element swapped from the right is not processed yet.
-
 
 ```java
 class Solution {
